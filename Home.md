@@ -1,0 +1,1 @@
+# Welcome to the `Whatsapp-web.js Handler` wiki!
